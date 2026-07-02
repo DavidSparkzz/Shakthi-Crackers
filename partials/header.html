@@ -1,0 +1,60 @@
+<!--
+  PARTIAL: Site Header
+  ------------------------------------------------------------------
+  This block is duplicated verbatim (only the "active" nav class and
+  the breadcrumb inside the page-hero differ) at the top of every page:
+  index.html, quick-shopping.html, checkout.html, login.html,
+  track-order.html, contact.html.
+
+  LARAVEL BLADE CONVERSION:
+  Save this file as resources/views/partials/header.blade.php and
+  replace this whole block in every page with:
+      @include('partials.header', ['active' => 'home'])
+  Then swap the hard-coded "active" class below for:
+      {{ $active === 'home' ? 'active' : '' }}
+------------------------------------------------------------------- -->
+<header class="site-header" id="siteHeader">
+  <div class="topbar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="topbar-free">
+        <i class="bi bi-truck me-1" aria-hidden="true"></i> Free Delivery on orders above &#8377;2000
+      </div>
+      <div class="topbar-contact d-flex gap-4">
+        <a href="tel:+918870622936"><i class="bi bi-telephone-fill me-1" aria-hidden="true"></i> <span>+91 88706 22936</span></a>
+        <a href="mailto:support@sashticrackers.in"><i class="bi bi-envelope-fill me-1" aria-hidden="true"></i> <span>support@sashticrackers.in</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-nav">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand-logo" aria-label="Sashti Crackers home">
+        <img src="assets/images/logo/logo.svg" alt="Sashti Crackers logo" width="180" height="56">
+      </a>
+
+      <nav class="main-menu" id="mainMenu" aria-label="Primary navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="quick-shopping.html">Quick Shopping</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="action-icon btn btn-link p-0" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search products">
+          <i class="bi bi-search" aria-hidden="true"></i>
+        </button>
+        <a href="login.html" class="action-icon" aria-label="Login to your account">
+          <i class="bi bi-person" aria-hidden="true"></i>
+        </a>
+        <a href="quick-shopping.html" class="action-icon" aria-label="View cart, 3 items">
+          <i class="bi bi-cart3" aria-hidden="true"></i>
+          <span class="cart-badge" id="cartBadge">3</span>
+        </a>
+        <a href="checkout.html" class="cart-total-pill d-none d-sm-inline-block" id="cartTotalPill">&#8377;0.00</a>
+        <button class="mobile-menu-toggle" type="button" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainMenu">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

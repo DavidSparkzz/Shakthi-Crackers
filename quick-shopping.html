@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Shopping | Sashti Crackers</title>
+<meta name="description" content="Add your favourite crackers, adjust quantity and see your total instantly — quick shopping made easy at Sashti Crackers.">
+<link rel="icon" href="assets/images/logo/logo.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="vendor/lightbox/lightbox.min.css">
+<link rel="stylesheet" href="vendor/aos/aos.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body class="has-mobile-bar">
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="topbar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="topbar-free"><i class="bi bi-truck me-1" aria-hidden="true"></i> Free Delivery on orders above &#8377;2000</div>
+      <div class="topbar-contact d-flex gap-4">
+        <a href="tel:+918870622936"><i class="bi bi-telephone-fill me-1" aria-hidden="true"></i> <span>+91 88706 22936</span></a>
+        <a href="mailto:support@sashticrackers.in"><i class="bi bi-envelope-fill me-1" aria-hidden="true"></i> <span>support@sashticrackers.in</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="main-nav">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand-logo" aria-label="Sashti Crackers home">
+        <img src="assets/images/logo/logo.svg" alt="Sashti Crackers logo" width="180" height="56">
+      </a>
+      <nav class="main-menu" id="mainMenu" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#aboutSection">About</a>
+        <a href="quick-shopping.html" class="active">Quick Shopping</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="header-actions">
+        <button class="action-icon btn btn-link p-0" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search products"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <a href="login.html" class="action-icon" aria-label="Login to your account"><i class="bi bi-person" aria-hidden="true"></i></a>
+        <a href="quick-shopping.html" class="action-icon" aria-label="View cart"><i class="bi bi-cart3" aria-hidden="true"></i><span class="cart-badge" id="cartBadge">0</span></a>
+        <a href="checkout.html" class="cart-total-pill d-none d-sm-inline-block" id="cartTotalPill">&#8377;0.00</a>
+        <button class="mobile-menu-toggle" type="button" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainMenu"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- ============ /HEADER ============ -->
+
+<main id="mainContent">
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="container position-relative">
+      <img src="assets/images/banners/hero-quick-shopping.svg" alt="" class="hero-decor d-none d-md-block" aria-hidden="true">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h1>Quick Shopping <span aria-hidden="true">🎉</span></h1>
+          <p class="mb-0" style="color:rgba(255,255,255,.9);">Add your favorite products, adjust quantity and celebrate Diwali with joy! <span aria-hidden="true">🪔</span></p>
+        </div>
+        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+          <div class="d-flex flex-wrap gap-2 justify-content-lg-end">
+            <button type="button" class="btn btn-purple btn-sm" id="downloadPdfBtn"><i class="bi bi-file-earmark-pdf me-1" aria-hidden="true"></i> Download Pricelist as PDF</button>
+            <button type="button" class="btn btn-primary-green btn-sm" id="downloadExcelBtn"><i class="bi bi-file-earmark-spreadsheet me-1" aria-hidden="true"></i> Download Pricelist as Excel</button>
+          </div>
+        </div>
+      </div>
+      <nav aria-label="breadcrumb" class="breadcrumb-custom mt-3">
+        <a href="index.html">Home</a> <span class="mx-1">&rsaquo;</span> <span class="current">Quick Shopping</span>
+      </nav>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- Marquee notice -->
+    <div class="marquee-strip rounded-3 my-3" role="status">
+      <div class="marquee-track">
+        <i class="bi bi-megaphone-fill mx-2" aria-hidden="true"></i> Total amount is more than &#8377;2500 only accepted &nbsp;&bull;&nbsp; Assured Delivery Before Diwali &nbsp;&bull;&nbsp;
+        <i class="bi bi-megaphone-fill mx-2" aria-hidden="true"></i> Total amount is more than &#8377;2500 only accepted &nbsp;&bull;&nbsp; Assured Delivery Before Diwali &nbsp;&bull;&nbsp;
+      </div>
+    </div>
+
+    <!-- STICKY SUMMARY CARDS -->
+    <div class="qs-summary-sticky">
+      <div class="row g-3">
+        <div class="col-6 col-md-3">
+          <div class="summary-card">
+            <div class="summary-icon" style="background:#6f42c1;"><i class="bi bi-box-seam" aria-hidden="true"></i></div>
+            <div class="summary-label">Number of Products</div>
+            <div class="summary-value" id="summaryProducts">06</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="summary-card">
+            <div class="summary-icon" style="background:var(--color-orange);"><i class="bi bi-gift" aria-hidden="true"></i></div>
+            <div class="summary-label">Number of Items</div>
+            <div class="summary-value" id="summaryItems">00</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="summary-card">
+            <div class="summary-icon" style="background:var(--color-primary-green);"><i class="bi bi-wallet2" aria-hidden="true"></i></div>
+            <div class="summary-label">Total Amount</div>
+            <div class="summary-value" id="summaryTotal">&#8377;0.00</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="summary-card">
+            <div class="summary-icon" style="background:#2196F3;"><i class="bi bi-piggy-bank" aria-hidden="true"></i></div>
+            <div class="summary-label">You Save</div>
+            <div class="summary-value" id="summarySave">&#8377;0.00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT LISTING -->
+    <div class="table-responsive mt-3">
+      <table class="table-cart w-100" id="quickShopTable">
+        <thead>
+          <tr>
+            <th style="width:90px;">Image</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th style="width:150px;">Qty</th>
+            <th style="width:120px;">Sub-Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="cat-header-row">
+            <td colspan="5"><i class="bi bi-gear-fill me-1" aria-hidden="true"></i> FLOWER POTS</td>
+          </tr>
+          <tr class="qs-product-row" data-price="120">
+            <td data-label="image"><a href="assets/images/products/flower-pot-asoka.svg" data-lightbox="quickshop" data-title="Flower Pots Asoka"><img src="assets/images/products/flower-pot-asoka.svg" class="cart-thumb" alt="Flower Pots Asoka" width="56" height="56" loading="lazy"></a></td>
+            <td data-label="product"><div class="fw-medium-custom">Flower Pots Asoka</div><div class="brand-label">Brand: Kalis</div></td>
+            <td data-label="price"><span class="price-offer">&#8377;120.00</span><br><span class="price-strike">&#8377;600.00</span></td>
+            <td data-label="qty">
+              <div class="qty-selector">
+                <button type="button" class="qty-minus" aria-label="Decrease quantity">-</button>
+                <input type="number" class="qty-input" value="0" min="0" aria-label="Quantity for Flower Pots Asoka">
+                <button type="button" class="qty-plus" aria-label="Increase quantity">+</button>
+              </div>
+            </td>
+            <td data-label="subtotal"><span class="row-subtotal">&#8377;0.00</span></td>
+          </tr>
+          <tr class="qs-product-row" data-price="200">
+            <td data-label="image"><a href="assets/images/products/flower-pot-colour-koti.svg" data-lightbox="quickshop" data-title="Flower Pots Colour Koti"><img src="assets/images/products/flower-pot-colour-koti.svg" class="cart-thumb" alt="Flower Pots Colour Koti" width="56" height="56" loading="lazy"></a></td>
+            <td data-label="product"><div class="fw-medium-custom">Flower Pots Colour Koti</div><div class="brand-label">Brand: Kalis</div></td>
+            <td data-label="price"><span class="price-offer">&#8377;200.00</span><br><span class="price-strike">&#8377;1,000.00</span></td>
+            <td data-label="qty">
+              <div class="qty-selector">
+                <button type="button" class="qty-minus" aria-label="Decrease quantity">-</button>
+                <input type="number" class="qty-input" value="0" min="0" aria-label="Quantity for Flower Pots Colour Koti">
+                <button type="button" class="qty-plus" aria-label="Increase quantity">+</button>
+              </div>
+            </td>
+            <td data-label="subtotal"><span class="row-subtotal">&#8377;0.00</span></td>
+          </tr>
+          <tr class="qs-product-row" data-price="195">
+            <td data-label="image"><a href="assets/images/products/flower-pot-deluxe.svg" data-lightbox="quickshop" data-title="Flower Pots Deluxe (5 Pc)"><img src="assets/images/products/flower-pot-deluxe.svg" class="cart-thumb" alt="Flower Pots Deluxe (5 Pc)" width="56" height="56" loading="lazy"></a></td>
+            <td data-label="product"><div class="fw-medium-custom">Flower Pots Deluxe (5 Pc)</div><div class="brand-label">Brand: Kalis</div></td>
+            <td data-label="price"><span class="price-offer">&#8377;195.00</span><br><span class="price-strike">&#8377;975.00</span></td>
+            <td data-label="qty">
+              <div class="qty-selector">
+                <button type="button" class="qty-minus" aria-label="Decrease quantity">-</button>
+                <input type="number" class="qty-input" value="0" min="0" aria-label="Quantity for Flower Pots Deluxe">
+                <button type="button" class="qty-plus" aria-label="Increase quantity">+</button>
+              </div>
+            </td>
+            <td data-label="subtotal"><span class="row-subtotal">&#8377;0.00</span></td>
+          </tr>
+          <tr class="qs-product-row" data-price="86">
+            <td data-label="image"><a href="assets/images/products/flower-pot-special.svg" data-lightbox="quickshop" data-title="Flower Pots Special"><img src="assets/images/products/flower-pot-special.svg" class="cart-thumb" alt="Flower Pots Special" width="56" height="56" loading="lazy"></a></td>
+            <td data-label="product"><div class="fw-medium-custom">Flower Pots Special</div><div class="brand-label">Brand: Kalis</div></td>
+            <td data-label="price"><span class="price-offer">&#8377;86.00</span><br><span class="price-strike">&#8377;430.00</span></td>
+            <td data-label="qty">
+              <div class="qty-selector">
+                <button type="button" class="qty-minus" aria-label="Decrease quantity">-</button>
+                <input type="number" class="qty-input" value="0" min="0" aria-label="Quantity for Flower Pots Special">
+                <button type="button" class="qty-plus" aria-label="Increase quantity">+</button>
+              </div>
+            </td>
+            <td data-label="subtotal"><span class="row-subtotal">&#8377;0.00</span></td>
+          </tr>
+
+          <tr class="cat-header-row">
+            <td colspan="5"><i class="bi bi-gear-fill me-1" aria-hidden="true"></i> CELEBRATION CRACKERS</td>
+          </tr>
+          <tr class="qs-product-row" data-price="4560">
+            <td data-label="image"><a href="assets/images/products/celebration-moments.svg" data-lightbox="quickshop" data-title="10x10 Celebration Moments"><img src="assets/images/products/celebration-moments.svg" class="cart-thumb" alt="10x10 Celebration Moments" width="56" height="56" loading="lazy"></a></td>
+            <td data-label="product"><div class="fw-medium-custom">10x10 Celebration Moments</div><div class="brand-label">Brand: Liya</div></td>
+            <td data-label="price"><span class="price-offer">&#8377;4,560.00</span><br><span class="price-strike">&#8377;22,800.00</span></td>
+            <td data-label="qty">
+              <div class="qty-selector">
+                <button type="button" class="qty-minus" aria-label="Decrease quantity">-</button>
+                <input type="number" class="qty-input" value="0" min="0" aria-label="Quantity for 10x10 Celebration Moments">
+                <button type="button" class="qty-plus" aria-label="Increase quantity">+</button>
+              </div>
+            </td>
+            <td data-label="subtotal"><span class="row-subtotal">&#8377;0.00</span></td>
+          </tr>
+          <tr class="qs-product-row" data-price="2890">
+            <td data-label="image"><a href="assets/images/products/pala-sola.svg" data-lightbox="quickshop" data-title="Pala Sola Ki (10x10)"><img src="assets/images/products/pala-sola.svg" class="cart-thumb" alt="Pala Sola Ki (10x10)" width="56" height="56" loading="lazy"></a></td>
+            <td data-label="product"><div class="fw-medium-custom">Pala Sola Ki (10x10)</div><div class="brand-label">Brand: Vadivel</div></td>
+            <td data-label="price"><span class="price-offer">&#8377;2,890.00</span><br><span class="price-strike">&#8377;14,450.00</span></td>
+            <td data-label="qty">
+              <div class="qty-selector">
+                <button type="button" class="qty-minus" aria-label="Decrease quantity">-</button>
+                <input type="number" class="qty-input" value="0" min="0" aria-label="Quantity for Pala Sola Ki">
+                <button type="button" class="qty-plus" aria-label="Increase quantity">+</button>
+              </div>
+            </td>
+            <td data-label="subtotal"><span class="row-subtotal">&#8377;0.00</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- STICKY BOTTOM TOTAL (Desktop) -->
+    <div class="qs-sticky-total-bar d-none d-md-block">
+      <div class="d-flex justify-content-between align-items-center">
+        <div class="fs-5">Grand Total (<span id="grandTotalItems">0</span> Items) &nbsp; <strong id="grandTotalValue">&#8377;0.00</strong></div>
+        <a href="checkout.html" class="btn btn-primary-green">Checkout <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- MOBILE FIXED BOTTOM BAR -->
+<div class="mobile-fixed-bar qs-mobile-bar" id="mobileFixedBar">
+  <div>
+    <div class="text-muted-custom" style="font-size:.75rem;">Grand Total</div>
+    <div class="grand-total-value fw-bold" id="mobileGrandTotal">&#8377;0.00</div>
+  </div>
+  <a href="checkout.html" class="btn btn-primary-green">Checkout</a>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<section class="feature-strip">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-delivery.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Door Delivery</div><div class="feature-sub">Min Delivery Charges Rs. 400</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-min-order.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Minimum Order - Rs. 2000/-</div><div class="feature-sub">Assured Delivery Before Diwali</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-safe-payments.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Safe Payments</div><div class="feature-sub">100% Secure Transactions</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-phone.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Phone: +91 88706 22936</div><div class="feature-sub">Order Online Now!</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <h6>Contact Us</h6>
+        <div class="contact-line"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Opposite to South side school,<br>Mettamalai, Sivakasi,<br>Tamil Nadu 626203.</span></div>
+        <div class="contact-line"><i class="bi bi-telephone-fill" aria-hidden="true"></i><span><a href="tel:+918870622936">+91 88706 22936</a></span></div>
+        <div class="contact-line"><i class="bi bi-envelope-fill" aria-hidden="true"></i><span><a href="mailto:support@sashticrackers.in">support@sashticrackers.in</a></span></div>
+        <div class="contact-line"><i class="bi bi-clock-fill" aria-hidden="true"></i><span>Mon - Sun: 8:00 AM - 8:00 PM</span></div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>My Account</h6>
+        <ul><li><a href="#">Order History</a></li><li><a href="login.html">My Account</a></li><li><a href="#">My Wishlist</a></li><li><a href="#">My Address Book</a></li><li><a href="#">My Wallet</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Information</h6>
+        <ul><li><a href="#">New Arrivals</a></li><li><a href="#">Site Map</a></li><li><a href="index.html#aboutSection">About Us</a></li><li><a href="quick-shopping.html">Quick Shopping</a></li><li><a href="#">Gift Fund</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Why Buy From Us</h6>
+        <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Return Policy</a></li><li><a href="#">Delivery</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="track-order.html">Track Order</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-cta-box" style="background-image: url('assets/images/backgrounds/diwali-pattern.svg');">
+          <h6 class="mb-1">Celebrate Diwali</h6>
+          <p class="mb-3" style="color:rgba(255,255,255,.85);">with Joy &amp; Safety</p>
+          <a href="#" class="btn btn-orange btn-sm">Download Price List</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div>&copy; <span id="currentYear">2026</span> Sashti Crackers. All Rights Reserved. &nbsp;|&nbsp; Powered by <a href="#">InfoBuild IT Solutions</a></div>
+      <div class="payment-icons d-flex align-items-center">
+        <img src="assets/images/icons/pay-visa.svg" alt="Visa" width="42" height="26">
+        <img src="assets/images/icons/pay-mastercard.svg" alt="MasterCard" width="42" height="26">
+        <img src="assets/images/icons/pay-rupay.svg" alt="RuPay" width="42" height="26">
+        <img src="assets/images/icons/pay-upi.svg" alt="UPI" width="42" height="26">
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0"><h5 class="modal-title" id="searchModalLabel">Search Products</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body">
+        <form role="search" onsubmit="return false;">
+          <div class="input-group"><span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span><label for="searchInput" class="visually-hidden">Search products</label><input type="search" id="searchInput" class="form-control" placeholder="Search for flower pots, sparklers..."></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ============ /FOOTER ============ -->
+
+<!-- Toast for downloads -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+  <div id="downloadToast" class="toast align-items-center text-white bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="downloadToastBody">Pricelist download started.</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+  </div>
+</div>
+
+<script src="vendor/jquery/jquery.min.js"></script>
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="vendor/lightbox/lightbox.min.js"></script>
+<script src="vendor/aos/aos.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/cart.js"></script>
+</body>
+</html>

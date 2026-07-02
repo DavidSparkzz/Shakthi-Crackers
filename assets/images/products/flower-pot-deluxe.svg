@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="200" height="260">
+  <rect width="200" height="260" fill="#F4FFF3"/>
+  <rect x="60" y="60" width="80" height="150" rx="10" fill="#FFFFFF" stroke="#E53935" stroke-width="3"/>
+  <rect x="60" y="60" width="80" height="34" rx="10" fill="#E53935"/>
+  <rect x="60" y="120" width="80" height="14" fill="#FDECEA"/>
+  <rect x="60" y="160" width="80" height="14" fill="#FDECEA"/>
+  <path d="M100 40 q-18 -22 0 -38 q18 16 0 38z" fill="#F89A22"/>
+  <circle cx="70" cy="30" r="4" fill="#E53935"/>
+  <circle cx="130" cy="26" r="4" fill="#0E7A2E"/>
+  <circle cx="100" cy="14" r="4" fill="#F89A22"/>
+  <text x="100" y="230" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="600" fill="#333333">FLOWER POT</text>
+</svg>

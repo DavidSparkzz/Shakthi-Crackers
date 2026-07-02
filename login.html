@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login / Sign In | Sashti Crackers</title>
+<meta name="description" content="Login or verify OTP to access your Sashti Crackers account — track orders, faster checkout, saved addresses and exclusive offers.">
+<link rel="icon" href="assets/images/logo/logo.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="vendor/aos/aos.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="topbar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="topbar-free"><i class="bi bi-truck me-1" aria-hidden="true"></i> Free Delivery on orders above &#8377;2000</div>
+      <div class="topbar-contact d-flex gap-4">
+        <a href="tel:+918870622936"><i class="bi bi-telephone-fill me-1" aria-hidden="true"></i> <span>+91 88706 22936</span></a>
+        <a href="mailto:support@sashticrackers.in"><i class="bi bi-envelope-fill me-1" aria-hidden="true"></i> <span>support@sashticrackers.in</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="main-nav">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand-logo" aria-label="Sashti Crackers home">
+        <img src="assets/images/logo/logo.svg" alt="Sashti Crackers logo" width="180" height="56">
+      </a>
+      <nav class="main-menu" id="mainMenu" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#aboutSection">About</a>
+        <a href="quick-shopping.html">Quick Shopping</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="header-actions">
+        <button class="action-icon btn btn-link p-0" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search products"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <a href="login.html" class="action-icon" aria-label="Login to your account"><i class="bi bi-person-fill text-green" aria-hidden="true"></i></a>
+        <a href="quick-shopping.html" class="action-icon" aria-label="View cart"><i class="bi bi-cart3" aria-hidden="true"></i><span class="cart-badge" id="cartBadge">0</span></a>
+        <a href="checkout.html" class="cart-total-pill d-none d-sm-inline-block" id="cartTotalPill">&#8377;0.00</a>
+        <button class="mobile-menu-toggle" type="button" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainMenu"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- ============ /HEADER ============ -->
+
+<main id="mainContent">
+
+  <section class="page-hero">
+    <div class="container position-relative">
+      <img src="assets/images/banners/hero-login.svg" alt="" class="hero-decor d-none d-md-block" aria-hidden="true">
+      <h1>Login / Sign In</h1>
+      <nav aria-label="breadcrumb" class="breadcrumb-custom">
+        <a href="index.html">Home</a> <span class="mx-1">&rsaquo;</span> <span class="current">Login</span>
+      </nav>
+    </div>
+  </section>
+
+  <div class="container my-5">
+    <div class="row g-4 align-items-stretch justify-content-center">
+
+      <div class="col-lg-6">
+        <div class="login-card h-100">
+          <h4 class="mb-1">Welcome Back!</h4>
+          <p class="text-muted-custom mb-4">Login or sign-up to continue shopping with Sashti Crackers</p>
+
+          <ul class="nav nav-tabs login-tabs mb-4" id="loginTab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="mobile-login-tab" data-bs-toggle="tab" data-bs-target="#mobileLoginPane" type="button" role="tab" aria-controls="mobileLoginPane" aria-selected="true">Mobile Login</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="otp-verification-tab" data-bs-toggle="tab" data-bs-target="#otpVerificationPane" type="button" role="tab" aria-controls="otpVerificationPane" aria-selected="false">OTP Verification</button>
+            </li>
+          </ul>
+
+          <div class="tab-content" id="loginTabContent">
+
+            <!-- MOBILE LOGIN -->
+            <div class="tab-pane fade show active" id="mobileLoginPane" role="tabpanel" aria-labelledby="mobile-login-tab">
+              <form id="mobileLoginForm" novalidate>
+                <div class="mb-3">
+                  <label class="form-label" for="mobileNumberInput">Mobile Number</label>
+                  <div class="input-group">
+                    <span class="input-group-text">+91</span>
+                    <input type="tel" class="form-control" id="mobileNumberInput" placeholder="Enter mobile number" pattern="[0-9]{10}" maxlength="10" required aria-describedby="mobileNumberHelp">
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="passwordInput">Password</label>
+                  <div class="input-group">
+                    <input type="password" class="form-control" id="passwordInput" placeholder="Enter password" required>
+                    <button class="btn btn-outline-green" type="button" id="togglePasswordBtn" aria-label="Show password"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                  </div>
+                </div>
+                <div class="form-check mb-3">
+                  <input class="form-check-input" type="checkbox" id="agreeTerms1" required>
+                  <label class="form-check-label" for="agreeTerms1">I agree to <a href="#">Terms &amp; Conditions</a></label>
+                </div>
+                <button type="submit" class="btn btn-primary-green w-100">Login</button>
+                <div class="text-center mt-3">
+                  <a href="#" data-bs-toggle="tab" data-bs-target="#otpVerificationPane" role="tab">Login with OTP instead</a>
+                </div>
+              </form>
+            </div>
+
+            <!-- OTP VERIFICATION -->
+            <div class="tab-pane fade" id="otpVerificationPane" role="tabpanel" aria-labelledby="otp-verification-tab">
+              <div id="otpStepMobile">
+                <div class="mb-3">
+                  <label class="form-label" for="otpMobileInput">Mobile Number</label>
+                  <div class="input-group">
+                    <span class="input-group-text">+91</span>
+                    <input type="tel" class="form-control" id="otpMobileInput" placeholder="Enter mobile number" pattern="[0-9]{10}" maxlength="10" required>
+                  </div>
+                </div>
+                <div class="form-check mb-3">
+                  <input class="form-check-input" type="checkbox" id="agreeTerms2" required>
+                  <label class="form-check-label" for="agreeTerms2">I agree to <a href="#">Terms &amp; Conditions</a></label>
+                </div>
+                <button type="button" class="btn btn-primary-green w-100" id="sendOtpBtn">Send OTP</button>
+              </div>
+
+              <div id="otpStepVerify" class="d-none">
+                <p class="mb-3">Enter the 6-digit OTP sent to <strong id="otpSentNumber">+91 XXXXXXXXXX</strong></p>
+                <div class="otp-inputs mb-3" id="otpInputsWrap">
+                  <input type="text" inputmode="numeric" maxlength="1" class="otp-box" aria-label="OTP digit 1">
+                  <input type="text" inputmode="numeric" maxlength="1" class="otp-box" aria-label="OTP digit 2">
+                  <input type="text" inputmode="numeric" maxlength="1" class="otp-box" aria-label="OTP digit 3">
+                  <input type="text" inputmode="numeric" maxlength="1" class="otp-box" aria-label="OTP digit 4">
+                  <input type="text" inputmode="numeric" maxlength="1" class="otp-box" aria-label="OTP digit 5">
+                  <input type="text" inputmode="numeric" maxlength="1" class="otp-box" aria-label="OTP digit 6">
+                </div>
+                <div class="text-center mb-3">
+                  <span class="text-muted-custom">Didn't receive code? </span>
+                  <button type="button" class="btn btn-link p-0" id="resendOtpBtn" disabled>Resend OTP (<span id="resendTimer">30</span>s)</button>
+                </div>
+                <button type="button" class="btn btn-primary-green w-100" id="verifyOtpBtn">Verify OTP</button>
+                <button type="button" class="btn btn-link w-100 mt-2" id="changeNumberBtn">Change Mobile Number</button>
+              </div>
+
+              <div id="otpSuccessMsg" class="d-none text-center py-3">
+                <i class="bi bi-check-circle-fill text-green" style="font-size:3rem;" aria-hidden="true"></i>
+                <h5 class="mt-3">Verified Successfully!</h5>
+                <p class="text-muted-custom">Redirecting to your account...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="why-login-card">
+          <h5 class="mb-3">Why Login?</h5>
+          <ul>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Track your orders</li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Faster checkout</li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Save your addresses</li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Exclusive offers &amp; updates</li>
+          </ul>
+          <img src="assets/images/banners/login-illustration.svg" alt="Login illustration" class="img-fluid mt-3" loading="lazy">
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<section class="feature-strip">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-delivery.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Door Delivery</div><div class="feature-sub">Min Delivery Charges Rs. 400</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-min-order.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Minimum Order - Rs. 2000/-</div><div class="feature-sub">Assured Delivery Before Diwali</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-safe-payments.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Safe Payments</div><div class="feature-sub">100% Secure Transactions</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-phone.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Phone: +91 88706 22936</div><div class="feature-sub">Order Online Now!</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <h6>Contact Us</h6>
+        <div class="contact-line"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Opposite to South side school,<br>Mettamalai, Sivakasi,<br>Tamil Nadu 626203.</span></div>
+        <div class="contact-line"><i class="bi bi-telephone-fill" aria-hidden="true"></i><span><a href="tel:+918870622936">+91 88706 22936</a></span></div>
+        <div class="contact-line"><i class="bi bi-envelope-fill" aria-hidden="true"></i><span><a href="mailto:support@sashticrackers.in">support@sashticrackers.in</a></span></div>
+        <div class="contact-line"><i class="bi bi-clock-fill" aria-hidden="true"></i><span>Mon - Sun: 8:00 AM - 8:00 PM</span></div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>My Account</h6>
+        <ul><li><a href="#">Order History</a></li><li><a href="login.html">My Account</a></li><li><a href="#">My Wishlist</a></li><li><a href="#">My Address Book</a></li><li><a href="#">My Wallet</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Information</h6>
+        <ul><li><a href="#">New Arrivals</a></li><li><a href="#">Site Map</a></li><li><a href="index.html#aboutSection">About Us</a></li><li><a href="quick-shopping.html">Quick Shopping</a></li><li><a href="#">Gift Fund</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Why Buy From Us</h6>
+        <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Return Policy</a></li><li><a href="#">Delivery</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="track-order.html">Track Order</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-cta-box" style="background-image: url('assets/images/backgrounds/diwali-pattern.svg');">
+          <h6 class="mb-1">Celebrate Diwali</h6>
+          <p class="mb-3" style="color:rgba(255,255,255,.85);">with Joy &amp; Safety</p>
+          <a href="#" class="btn btn-orange btn-sm">Download Price List</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div>&copy; <span id="currentYear">2026</span> Sashti Crackers. All Rights Reserved. &nbsp;|&nbsp; Powered by <a href="#">InfoBuild IT Solutions</a></div>
+      <div class="payment-icons d-flex align-items-center">
+        <img src="assets/images/icons/pay-visa.svg" alt="Visa" width="42" height="26">
+        <img src="assets/images/icons/pay-mastercard.svg" alt="MasterCard" width="42" height="26">
+        <img src="assets/images/icons/pay-rupay.svg" alt="RuPay" width="42" height="26">
+        <img src="assets/images/icons/pay-upi.svg" alt="UPI" width="42" height="26">
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0"><h5 class="modal-title" id="searchModalLabel">Search Products</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body">
+        <form role="search" onsubmit="return false;">
+          <div class="input-group"><span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span><label for="searchInput" class="visually-hidden">Search products</label><input type="search" id="searchInput" class="form-control" placeholder="Search for flower pots, sparklers..."></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ============ /FOOTER ============ -->
+
+<script src="vendor/jquery/jquery.min.js"></script>
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="vendor/aos/aos.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/login.js"></script>
+</body>
+</html>

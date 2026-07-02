@@ -1,0 +1,154 @@
+<!--
+  PARTIAL: Feature strip + Site Footer + Scroll-to-top button
+  ------------------------------------------------------------------
+  Duplicated verbatim at the bottom of every page (before the vendor
+  <script> tags).
+
+  LARAVEL BLADE CONVERSION:
+  Save as resources/views/partials/footer.blade.php and replace this
+  whole block with: @include('partials.footer')
+------------------------------------------------------------------- -->
+<section class="feature-strip">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <div class="feature-item">
+          <img src="assets/images/icons/feature-delivery.svg" alt="" width="48" height="48" aria-hidden="true">
+          <div>
+            <div class="feature-title">Door Delivery</div>
+            <div class="feature-sub">Min Delivery Charges Rs. 400</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="feature-item">
+          <img src="assets/images/icons/feature-min-order.svg" alt="" width="48" height="48" aria-hidden="true">
+          <div>
+            <div class="feature-title">Minimum Order - Rs. 2000/-</div>
+            <div class="feature-sub">Assured Delivery Before Diwali</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="feature-item">
+          <img src="assets/images/icons/feature-safe-payments.svg" alt="" width="48" height="48" aria-hidden="true">
+          <div>
+            <div class="feature-title">Safe Payments</div>
+            <div class="feature-sub">100% Secure Transactions</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="feature-item">
+          <img src="assets/images/icons/feature-phone.svg" alt="" width="48" height="48" aria-hidden="true">
+          <div>
+            <div class="feature-title">Phone: +91 88706 22936</div>
+            <div class="feature-sub">Order Online Now!</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <h6>Contact Us</h6>
+        <div class="contact-line">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          <span>Opposite to South side school,<br>Mettamalai, Sivakasi,<br>Tamil Nadu 626203.</span>
+        </div>
+        <div class="contact-line">
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+          <span><a href="tel:+918870622936">+91 88706 22936</a></span>
+        </div>
+        <div class="contact-line">
+          <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+          <span><a href="mailto:support@sashticrackers.in">support@sashticrackers.in</a></span>
+        </div>
+        <div class="contact-line">
+          <i class="bi bi-clock-fill" aria-hidden="true"></i>
+          <span>Mon - Sun: 8:00 AM - 8:00 PM</span>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-6">
+        <h6>My Account</h6>
+        <ul>
+          <li><a href="#">Order History</a></li>
+          <li><a href="login.html">My Account</a></li>
+          <li><a href="#">My Wishlist</a></li>
+          <li><a href="#">My Address Book</a></li>
+          <li><a href="#">My Wallet</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6">
+        <h6>Information</h6>
+        <ul>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Site Map</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="quick-shopping.html">Quick Shopping</a></li>
+          <li><a href="#">Gift Fund</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6">
+        <h6>Why Buy From Us</h6>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Delivery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="track-order.html">Track Order</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-cta-box" style="background-image: url('assets/images/backgrounds/diwali-pattern.svg');">
+          <h6 class="mb-1">Celebrate Diwali</h6>
+          <p class="mb-3" style="color:rgba(255,255,255,.85);">with Joy &amp; Safety</p>
+          <a href="#" class="btn btn-orange btn-sm">Download Price List</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div>&copy; <span id="currentYear">2026</span> Sashti Crackers. All Rights Reserved. &nbsp;|&nbsp; Powered by <a href="#">InfoBuild IT Solutions</a></div>
+      <div class="payment-icons d-flex align-items-center">
+        <img src="assets/images/icons/pay-visa.svg" alt="Visa" width="42" height="26">
+        <img src="assets/images/icons/pay-mastercard.svg" alt="MasterCard" width="42" height="26">
+        <img src="assets/images/icons/pay-rupay.svg" alt="RuPay" width="42" height="26">
+        <img src="assets/images/icons/pay-upi.svg" alt="UPI" width="42" height="26">
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">
+  <i class="bi bi-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- Search Modal (shared) -->
+<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <h5 class="modal-title" id="searchModalLabel">Search Products</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form role="search" onsubmit="return false;">
+          <div class="input-group">
+            <span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span>
+            <label for="searchInput" class="visually-hidden">Search products</label>
+            <input type="search" id="searchInput" class="form-control" placeholder="Search for flower pots, sparklers...">
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

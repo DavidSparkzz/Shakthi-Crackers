@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Sashti Crackers</title>
+<meta name="description" content="Get in touch with Sashti Crackers, Sivakasi — send us a message, view our working hours, or find us on the map.">
+<link rel="icon" href="assets/images/logo/logo.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="vendor/aos/aos.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="topbar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="topbar-free"><i class="bi bi-truck me-1" aria-hidden="true"></i> Free Delivery on orders above &#8377;2000</div>
+      <div class="topbar-contact d-flex gap-4">
+        <a href="tel:+918870622936"><i class="bi bi-telephone-fill me-1" aria-hidden="true"></i> <span>+91 88706 22936</span></a>
+        <a href="mailto:support@sashticrackers.in"><i class="bi bi-envelope-fill me-1" aria-hidden="true"></i> <span>support@sashticrackers.in</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="main-nav">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand-logo" aria-label="Sashti Crackers home">
+        <img src="assets/images/logo/logo.svg" alt="Sashti Crackers logo" width="180" height="56">
+      </a>
+      <nav class="main-menu" id="mainMenu" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#aboutSection">About</a>
+        <a href="quick-shopping.html">Quick Shopping</a>
+        <a href="contact.html" class="active">Contact Us</a>
+      </nav>
+      <div class="header-actions">
+        <button class="action-icon btn btn-link p-0" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search products"><i class="bi bi-search" aria-hidden="true"></i></button>
+        <a href="login.html" class="action-icon" aria-label="Login to your account"><i class="bi bi-person" aria-hidden="true"></i></a>
+        <a href="quick-shopping.html" class="action-icon" aria-label="View cart"><i class="bi bi-cart3" aria-hidden="true"></i><span class="cart-badge" id="cartBadge">0</span></a>
+        <a href="checkout.html" class="cart-total-pill d-none d-sm-inline-block" id="cartTotalPill">&#8377;0.00</a>
+        <button class="mobile-menu-toggle" type="button" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainMenu"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- ============ /HEADER ============ -->
+
+<main id="mainContent">
+
+  <section class="page-hero">
+    <div class="container position-relative">
+      <img src="assets/images/banners/hero-contact.svg" alt="" class="hero-decor d-none d-md-block" aria-hidden="true">
+      <h1>Contact Us</h1>
+      <nav aria-label="breadcrumb" class="breadcrumb-custom">
+        <a href="index.html">Home</a> <span class="mx-1">&rsaquo;</span> <span class="current">Contact Us</span>
+      </nav>
+    </div>
+  </section>
+
+  <div class="container my-5">
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="contact-info-card text-center" data-aos="fade-up">
+          <i class="bi bi-geo-alt-fill fs-2" aria-hidden="true"></i>
+          <h6 class="mt-2 mb-1">Our Address</h6>
+          <p class="mb-0 text-muted-custom">Opposite to South side school, Mettamalai, Sivakasi, Tamil Nadu 626203.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="contact-info-card text-center" data-aos="fade-up" data-aos-delay="50">
+          <i class="bi bi-telephone-fill fs-2" aria-hidden="true"></i>
+          <h6 class="mt-2 mb-1">Call Us</h6>
+          <p class="mb-0"><a href="tel:+918870622936">+91 88706 22936</a></p>
+          <p class="mb-0 text-muted-custom">Mon - Sun: 8:00 AM - 8:00 PM</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="contact-info-card text-center" data-aos="fade-up" data-aos-delay="100">
+          <i class="bi bi-envelope-fill fs-2" aria-hidden="true"></i>
+          <h6 class="mt-2 mb-1">Email Us</h6>
+          <p class="mb-0"><a href="mailto:support@sashticrackers.in">support@sashticrackers.in</a></p>
+          <p class="mb-0 text-muted-custom">We reply within 24 hours</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-7" data-aos="fade-right">
+        <div class="card-soft p-4">
+          <h5 class="mb-3">Send Us a Message</h5>
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="contactName">Name</label>
+                <input type="text" class="form-control" id="contactName" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="contactPhone">Phone</label>
+                <input type="tel" class="form-control" id="contactPhone" pattern="[0-9]{10}" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="contactEmail">Email</label>
+                <input type="email" class="form-control" id="contactEmail" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="contactSubject">Subject</label>
+                <input type="text" class="form-control" id="contactSubject" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="contactMessage">Message</label>
+                <textarea class="form-control" id="contactMessage" rows="5" required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary-green mt-4"><i class="bi bi-send me-1" aria-hidden="true"></i> Send Message</button>
+          </form>
+          <div id="contactSuccessAlert" class="alert alert-success mt-3 d-none" role="alert">
+            Thank you! Your message has been sent. We'll get back to you shortly.
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5" data-aos="fade-left">
+        <div class="map-frame-wrap mb-4">
+          <iframe
+            title="Sashti Crackers location map"
+            src="https://www.google.com/maps?q=Sivakasi,Tamil+Nadu+626203&output=embed"
+            width="100%" height="260" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <div class="contact-info-card">
+          <h6 class="mb-3"><i class="bi bi-clock-fill me-1" aria-hidden="true"></i> Working Hours</h6>
+          <div class="d-flex justify-content-between border-bottom py-2"><span>Monday - Saturday</span><span class="fw-medium-custom">8:00 AM - 8:00 PM</span></div>
+          <div class="d-flex justify-content-between py-2"><span>Sunday</span><span class="fw-medium-custom">8:00 AM - 8:00 PM</span></div>
+
+          <h6 class="mt-4 mb-3"><i class="bi bi-share-fill me-1" aria-hidden="true"></i> Follow Us</h6>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<section class="feature-strip">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-delivery.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Door Delivery</div><div class="feature-sub">Min Delivery Charges Rs. 400</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-min-order.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Minimum Order - Rs. 2000/-</div><div class="feature-sub">Assured Delivery Before Diwali</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-safe-payments.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Safe Payments</div><div class="feature-sub">100% Secure Transactions</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="feature-item"><img src="assets/images/icons/feature-phone.svg" alt="" width="48" height="48" aria-hidden="true"><div><div class="feature-title">Phone: +91 88706 22936</div><div class="feature-sub">Order Online Now!</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <h6>Contact Us</h6>
+        <div class="contact-line"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Opposite to South side school,<br>Mettamalai, Sivakasi,<br>Tamil Nadu 626203.</span></div>
+        <div class="contact-line"><i class="bi bi-telephone-fill" aria-hidden="true"></i><span><a href="tel:+918870622936">+91 88706 22936</a></span></div>
+        <div class="contact-line"><i class="bi bi-envelope-fill" aria-hidden="true"></i><span><a href="mailto:support@sashticrackers.in">support@sashticrackers.in</a></span></div>
+        <div class="contact-line"><i class="bi bi-clock-fill" aria-hidden="true"></i><span>Mon - Sun: 8:00 AM - 8:00 PM</span></div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>My Account</h6>
+        <ul><li><a href="#">Order History</a></li><li><a href="login.html">My Account</a></li><li><a href="#">My Wishlist</a></li><li><a href="#">My Address Book</a></li><li><a href="#">My Wallet</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Information</h6>
+        <ul><li><a href="#">New Arrivals</a></li><li><a href="#">Site Map</a></li><li><a href="index.html#aboutSection">About Us</a></li><li><a href="quick-shopping.html">Quick Shopping</a></li><li><a href="#">Gift Fund</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Why Buy From Us</h6>
+        <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Return Policy</a></li><li><a href="#">Delivery</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="track-order.html">Track Order</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-cta-box" style="background-image: url('assets/images/backgrounds/diwali-pattern.svg');">
+          <h6 class="mb-1">Celebrate Diwali</h6>
+          <p class="mb-3" style="color:rgba(255,255,255,.85);">with Joy &amp; Safety</p>
+          <a href="#" class="btn btn-orange btn-sm">Download Price List</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div>&copy; <span id="currentYear">2026</span> Sashti Crackers. All Rights Reserved. &nbsp;|&nbsp; Powered by <a href="#">InfoBuild IT Solutions</a></div>
+      <div class="payment-icons d-flex align-items-center">
+        <img src="assets/images/icons/pay-visa.svg" alt="Visa" width="42" height="26">
+        <img src="assets/images/icons/pay-mastercard.svg" alt="MasterCard" width="42" height="26">
+        <img src="assets/images/icons/pay-rupay.svg" alt="RuPay" width="42" height="26">
+        <img src="assets/images/icons/pay-upi.svg" alt="UPI" width="42" height="26">
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0"><h5 class="modal-title" id="searchModalLabel">Search Products</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body">
+        <form role="search" onsubmit="return false;">
+          <div class="input-group"><span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span><label for="searchInput" class="visually-hidden">Search products</label><input type="search" id="searchInput" class="form-control" placeholder="Search for flower pots, sparklers..."></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ============ /FOOTER ============ -->
+
+<script src="vendor/jquery/jquery.min.js"></script>
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="vendor/aos/aos.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
